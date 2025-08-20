@@ -6,5 +6,10 @@ project(${TARGET_NAME} CXX)
 
 add_executable(
     ${TARGET_NAME}
-    Main.cpp
+    "Config.h"
+    "Console.cpp"
+    "Console.h"
+    "Main.cpp"
+    "Output.cpp"
+    "Output.h"
 )
