@@ -4,12 +4,13 @@
 #include "Config.h"
 #include "Output.h"
 #include "Package.h"
+#include "Robot.h"
 
 int main()
 {
     srand((unsigned int)time(nullptr));
 
-    Coordinate robot{ ROBOT_START_ROW, ROBOT_START_COLUMN };
+    Coordinate robot = GetRobotPosition();
     Coordinate package = GetPackagePosition(robot);
 
     PrintWarehouse(robot, package);
