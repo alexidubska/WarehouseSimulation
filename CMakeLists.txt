@@ -1,0 +1,10 @@
+cmake_minimum_required(VERSION 3.12)
+
+set(TARGET_NAME Warehouse)
+
+project(${TARGET_NAME} CXX)
+
+add_executable(
+    ${TARGET_NAME}
+    Main.cpp
+)
