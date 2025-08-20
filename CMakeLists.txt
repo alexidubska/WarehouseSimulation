@@ -14,6 +14,8 @@ add_executable(
     "Output.h"
     "Package.cpp"
     "Package.h"
+    "Platform.cpp"
+    "Platform.h"
     "Robot.cpp"
     "Robot.h"
     "Types/Coordinate.h"
