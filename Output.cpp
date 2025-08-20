@@ -7,6 +7,12 @@
 
 using namespace std;
 
+void PrintRobot(const unsigned int row, const unsigned int column)
+{
+    SetCursorPosition(row, column);
+    cout << 'R';
+}
+
 void PrintStorage()
 {
     for (int row = 0; row < STORAGE_HEIGHT; row++)
@@ -33,8 +39,11 @@ void PrintWorkArea()
     }
 }
 
-void PrintWarehouse()
+void PrintWarehouse(const unsigned int row, const unsigned int column)
 {
     PrintWorkArea();
     PrintStorage();
+    PrintRobot(row, column);
+
+    SetCursorPosition(WORK_AREA_HEIGHT, 0);
 }

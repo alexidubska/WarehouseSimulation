@@ -2,5 +2,8 @@
 
 int main()
 {
-    PrintWarehouse();
+    unsigned int robotRow = 2;
+    unsigned int robotColumn = 1;
+
+    PrintWarehouse(robotRow, robotColumn);
 }
