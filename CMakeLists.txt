@@ -12,4 +12,5 @@ add_executable(
     "Main.cpp"
     "Output.cpp"
     "Output.h"
+    "Types/Coordinate.h"
 )
