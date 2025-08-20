@@ -7,25 +7,25 @@
 
 using namespace std;
 
-void PrintPackage(const unsigned int row, const unsigned int column)
+void PrintPackage(const Coordinate robot)
 {
-    SetCursorPosition(row, column);
+    SetCursorPosition(robot);
     cout << 'P';
 }
 
-void PrintRobot(const unsigned int row, const unsigned int column)
+void PrintRobot(const Coordinate package)
 {
-    SetCursorPosition(row, column);
+    SetCursorPosition(package);
     cout << 'R';
 }
 
 void PrintStorage()
 {
-    for (int row = 0; row < STORAGE_HEIGHT; row++)
+    for (unsigned int row = 0; row < STORAGE_HEIGHT; row++)
     {
-        for (int column = 0; column < STORAGE_WIDTH; column++)
+        for (unsigned int column = 0; column < STORAGE_WIDTH; column++)
         {
-            SetCursorPosition(row, column + WORK_AREA_WIDTH);
+            SetCursorPosition({ row, column + WORK_AREA_WIDTH });
             cout << 'S';
         }
         cout << endl;
@@ -34,23 +34,23 @@ void PrintStorage()
 
 void PrintWorkArea()
 {
-    for (int row = 0; row < WORK_AREA_HEIGHT; row++)
+    for (unsigned int row = 0; row < WORK_AREA_HEIGHT; row++)
     {
-        for (int column = 0; column < WORK_AREA_WIDTH; column++)
+        for (unsigned int column = 0; column < WORK_AREA_WIDTH; column++)
         {
-            SetCursorPosition(row, column);
+            SetCursorPosition({ row, column });
             cout << 'W';
         }
         cout << endl;
     }
 }
 
-void PrintWarehouse(const unsigned int robotRow, const unsigned int robotColumn, const unsigned int packageRow, const unsigned int packageColumn)
+void PrintWarehouse(const Coordinate robot, const Coordinate package)
 {
     PrintWorkArea();
     PrintStorage();
-    PrintRobot(robotRow, robotColumn);
-    PrintPackage(packageRow, packageColumn);
+    PrintRobot(robot);
+    PrintPackage(package);
 
-    SetCursorPosition(WORK_AREA_HEIGHT, 0);
+    SetCursorPosition({ WORK_AREA_HEIGHT, 0 });
 }

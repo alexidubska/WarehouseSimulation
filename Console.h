@@ -1,3 +1,5 @@
 #pragma once
 
-void SetCursorPosition(const unsigned int row, const unsigned int column);
+#include "Types/Coordinate.h"
+
+void SetCursorPosition(const Coordinate position);
