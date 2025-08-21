@@ -7,23 +7,23 @@ Coordinate GetRobotPosition()
     return { ROBOT_DOCK_ROW, ROBOT_DOCK_COLUMN };
 }
 
-Coordinate MoveRobot(const Coordinate robot, const Coordinate package)
+Coordinate MoveRobot(const Coordinate robot, const Coordinate destination)
 {
     Coordinate newRobot = robot;
 
-    if (package.column > robot.column)
+    if (destination.column > robot.column)
     {
         newRobot = MoveRobotRight(robot);
     }
-    else if (package.column < robot.column)
+    else if (destination.column < robot.column)
     {
         newRobot = MoveRobotLeft(robot);
     }
-    else if (package.row < robot.row)
+    else if (destination.row < robot.row)
     {
         newRobot = MoveRobotUp(robot);
     }
-    else if (package.row > robot.row)
+    else if (destination.row > robot.row)
     {
         newRobot = MoveRobotDown(robot);
     }
