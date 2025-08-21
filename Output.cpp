@@ -19,14 +19,22 @@ void PrintRobot(const Coordinate package)
     cout << 'R';
 }
 
-void PrintStorage()
+void PrintStorage(const Storage storage)
 {
     for (unsigned int row = 0; row < STORAGE_HEIGHT; row++)
     {
         for (unsigned int column = 0; column < STORAGE_WIDTH; column++)
         {
             SetCursorPosition({ row, column + WORK_AREA_WIDTH });
-            cout << 'S';
+
+            if (row < storage.occupied)
+            {
+                cout << 'P';
+            }
+            else
+            {
+                cout << 'S';
+            }
         }
         cout << endl;
     }
@@ -45,10 +53,10 @@ void PrintWorkArea()
     }
 }
 
-void PrintWarehouse(const Coordinate robot, const Coordinate package)
+void PrintWarehouse(const Storage storage, const Coordinate robot, const Coordinate package)
 {
     PrintWorkArea();
-    PrintStorage();
+    PrintStorage(storage);
     PrintRobot(robot);
 
     if (robot.row != package.row || robot.column != package.column)

@@ -24,7 +24,7 @@ void Run()
 
         while (true)
         {
-            PrintWarehouse(robot, package);
+            PrintWarehouse(storage, robot, package);
             PauseProgram(FRAME_TIME);
 
             if (robot.row == destination.row && robot.column == destination.column)
