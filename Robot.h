@@ -3,6 +3,7 @@
 #include "Types/Coordinate.h"
 
 Coordinate GetRobotPosition();
+Coordinate MoveRobot(const Coordinate robot, const Coordinate package);
 Coordinate MoveRobotDown(const Coordinate robot);
 Coordinate MoveRobotLeft(const Coordinate robot);
 Coordinate MoveRobotRight(const Coordinate robot);

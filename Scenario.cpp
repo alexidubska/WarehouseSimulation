@@ -18,13 +18,12 @@ void Run()
             PrintWarehouse(robot, package);
             PauseProgram(FRAME_TIME);
 
-            const Coordinate newRobot = MoveRobotRight(robot);
-            if (newRobot.row == robot.row && newRobot.column == robot.column)
+            if (robot.row == package.row && robot.column == package.column)
             {
                 break;
             }
 
-            robot = newRobot;
+            robot = MoveRobot(robot, package);
         }
     }
 }
