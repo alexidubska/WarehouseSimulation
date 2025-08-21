@@ -23,7 +23,7 @@ Coordinate MoveRobot(const Coordinate robot, const Coordinate package)
     {
         newRobot = MoveRobotUp(robot);
     }
-    else if (package.row < robot.row)
+    else if (package.row > robot.row)
     {
         newRobot = MoveRobotDown(robot);
     }
