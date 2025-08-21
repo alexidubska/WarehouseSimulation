@@ -21,4 +21,5 @@ add_executable(
     "Scenario.cpp"
     "Scenario.h"
     "Types/Coordinate.h"
+    "Types/Storage.h"
 )
