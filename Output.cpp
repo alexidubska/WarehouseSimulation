@@ -50,7 +50,11 @@ void PrintWarehouse(const Coordinate robot, const Coordinate package)
     PrintWorkArea();
     PrintStorage();
     PrintRobot(robot);
-    PrintPackage(package);
+
+    if (robot.row != package.row || robot.column != package.column)
+    {
+        PrintPackage(package);
+    }
 
     SetCursorPosition({ WORK_AREA_HEIGHT, 0 });
 }
