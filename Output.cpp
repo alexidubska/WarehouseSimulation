@@ -27,14 +27,16 @@ void PrintStorage(const Storage storage)
         {
             SetCursorPosition({ row, column + WORK_AREA_WIDTH });
 
+            cout << '|';
             if (row < storage.occupied)
             {
                 cout << 'P';
             }
             else
             {
-                cout << 'S';
+                cout << ' ';
             }
+            cout << '|';
         }
         cout << endl;
     }
@@ -47,7 +49,7 @@ void PrintWorkArea()
         for (unsigned int column = 0; column < WORK_AREA_WIDTH; column++)
         {
             SetCursorPosition({ row, column });
-            cout << 'W';
+            cout << '-';
         }
         cout << endl;
     }
