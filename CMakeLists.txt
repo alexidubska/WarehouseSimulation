@@ -18,5 +18,7 @@ add_executable(
     "Platform.h"
     "Robot.cpp"
     "Robot.h"
+    "Scenario.cpp"
+    "Scenario.h"
     "Types/Coordinate.h"
 )
